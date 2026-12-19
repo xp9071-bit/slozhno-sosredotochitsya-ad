@@ -89,7 +89,7 @@
 }
 
 .header__theme-menu-button {
-  padding: 2px 13px;
+  padding: 1px 13px;
   border: 1px solid transparent;
   color: var(--menu-color);
   line-height: 18px;
@@ -304,6 +304,7 @@ a:focus-visible {
 
   .header__title {
     overflow-wrap: normal;
+    max-inline-size: 100%;
     margin-inline-start: 0;
   }
 
@@ -334,10 +335,11 @@ a:focus-visible {
   }
 
   .gallery__grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .gallery__image {
+    min-inline-size: 0;
     grid-column: auto;
     grid-row: auto;
     block-size: auto;
