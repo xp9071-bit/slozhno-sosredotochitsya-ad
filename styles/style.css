@@ -25,6 +25,9 @@
 }
 
 .header {
+  background-image: var(--background-image);
+  background-position: center;
+  background-size: cover;
   display: grid;
   grid-template-rows: 1fr min-content 1fr;
   min-block-size: 668px;
@@ -92,7 +95,7 @@
   padding: 1px 13px;
   border: 1px solid transparent;
   color: var(--menu-color);
-  line-height: 18px;
+  line-height: normal;
   text-transform: lowercase;
   background: transparent;
   cursor: pointer;
@@ -118,7 +121,7 @@
 .header__title,
 .footer__title {
   color: var(--title-color);
-  font-size: clamp(7.25rem, 0.5625rem + 14.5833vw, 9.8125rem);
+  font-size: clamp(7.25rem, 0.5625rem + 14.4531vw, 9.8125rem);
   font-weight: 700;
   line-height: 0.825;
   text-shadow: 4px 4px 0 var(--title-shadow);
@@ -246,6 +249,7 @@ a:focus-visible {
 }
 
 .footer {
+  background-color: var(--bg-color);
   display: grid;
   place-items: center;
   block-size: 100vh;
@@ -268,7 +272,11 @@ a:focus-visible {
   }
 
   .section_columns {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: 1fr 2fr;
+  }
+
+  .section_columns > .section__articles {
+    grid-column: 2;
   }
 
   .section_reasons .section__articles {
