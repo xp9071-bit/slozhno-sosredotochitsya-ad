@@ -247,7 +247,6 @@ a:focus-visible {
 
 .footer {
   display: grid;
-  background-color: var(--bg-color);
   place-items: center;
   block-size: 100vh;
   min-block-size: 668px;
@@ -255,7 +254,7 @@ a:focus-visible {
 }
 
 .footer__title {
-  text-shadow: 2px 2px 0 var(--title-shadow);
+  text-shadow: 2px 2px 0 var(--accent-color);
 }
 
 @media (width < 1024px) {
@@ -304,6 +303,7 @@ a:focus-visible {
   }
 
   .header__title {
+    overflow-wrap: normal;
     margin-inline-start: 0;
   }
 
@@ -356,7 +356,7 @@ a:focus-visible {
     --accent-color: #ff8dcb;
     --heading-color: #353430;
     --title-color: #ffc2e6;
-  --title-shadow: #ff0070;
+    --title-shadow: #ff0070;
     --decor-color: #353430;
     --menu-color: #353430;
     --menu-hover: rgb(53 52 48 / 0.4);
