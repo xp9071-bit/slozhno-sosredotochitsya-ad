@@ -89,7 +89,7 @@
 }
 
 .header__theme-menu-button {
-  padding: 1px 13px;
+  padding: 2px 13px;
   border: 1px solid transparent;
   color: var(--menu-color);
   line-height: 18px;
@@ -203,7 +203,7 @@ a:focus-visible {
 }
 
 .section_reasons .section__title {
-  inline-size: calc((100% - 40px) / 3);
+  max-inline-size: calc((100% - 40px) / 3);
 }
 
 .section_reasons .section__articles {
@@ -218,7 +218,6 @@ a:focus-visible {
 .gallery__grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  grid-template-rows: repeat(3, auto);
   gap: 20px;
 }
 
@@ -227,8 +226,6 @@ a:focus-visible {
   inline-size: 100%;
   block-size: 100%;
   object-fit: cover;
-  min-inline-size: 0;
-  min-block-size: 0;
 }
 
 .gallery__image_sunset {
@@ -328,7 +325,7 @@ a:focus-visible {
   }
 
   .section_reasons .section__title {
-    inline-size: 100%;
+    max-inline-size: none;
   }
 
   .gallery,
