@@ -4,6 +4,7 @@
   --accent-color: #ff0070;
   --heading-color: #ff0070;
   --title-color: #db00ff;
+  --title-shadow: #ff0070;
   --decor-color: #000028;
   --menu-color: #ff0070;
   --menu-hover: rgb(255 0 112 / 0.4);
@@ -120,7 +121,7 @@
   font-size: clamp(7.25rem, 0.5625rem + 14.5833vw, 9.8125rem);
   font-weight: 700;
   line-height: 0.825;
-  text-shadow: 4px 4px 0 var(--accent-color);
+  text-shadow: 4px 4px 0 var(--title-shadow);
 }
 
 .header__title {
@@ -153,7 +154,11 @@
 }
 
 .section_columns {
-  grid-template-columns: 1fr 2fr;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.section_columns > .section__articles {
+  grid-column: span 2;
 }
 
 .section__title {
@@ -198,7 +203,7 @@ a:focus-visible {
 }
 
 .section_reasons .section__title {
-  max-inline-size: 32%;
+  max-inline-size: calc((100% - 40px) / 3);
 }
 
 .section_reasons .section__articles {
@@ -250,7 +255,7 @@ a:focus-visible {
 }
 
 .footer__title {
-  text-shadow: 2px 2px 0 var(--accent-color);
+  text-shadow: 2px 2px 0 var(--title-shadow);
 }
 
 @media (width < 1024px) {
@@ -264,7 +269,7 @@ a:focus-visible {
   }
 
   .section_columns {
-    grid-template-columns: 1fr 2fr;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   .section_reasons .section__articles {
@@ -293,6 +298,11 @@ a:focus-visible {
     inset-inline-end: 19px;
   }
 
+  .header__title,
+  .footer__title {
+    font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  }
+
   .header__title {
     margin-inline-start: 0;
   }
@@ -308,6 +318,10 @@ a:focus-visible {
 
   .section_columns {
     grid-template-columns: 1fr;
+  }
+
+  .section_columns > .section__articles {
+    grid-column: auto;
   }
 
   .section_reasons .section__title {
@@ -342,6 +356,7 @@ a:focus-visible {
     --accent-color: #ff8dcb;
     --heading-color: #353430;
     --title-color: #ffc2e6;
+  --title-shadow: #ff0070;
     --decor-color: #353430;
     --menu-color: #353430;
     --menu-hover: rgb(53 52 48 / 0.4);
@@ -357,6 +372,7 @@ a:focus-visible {
   --accent-color: #ff8dcb;
   --heading-color: #353430;
   --title-color: #ffc2e6;
+  --title-shadow: #ff0070;
   --decor-color: #353430;
   --menu-color: #353430;
   --menu-hover: rgb(53 52 48 / 0.4);
