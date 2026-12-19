@@ -242,6 +242,7 @@ a:focus-visible {
 
 .footer {
   display: grid;
+  background-color: var(--bg-color);
   place-items: center;
   block-size: 100vh;
   min-block-size: 668px;
